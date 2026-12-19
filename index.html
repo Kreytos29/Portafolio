@@ -16,6 +16,11 @@
     --toast: #ff2d78;
     --nexo: #e0303f;
     --cross: #ff4d5a;
+    --emu: #7c5cff;
+    --realce: #2ec4b6;
+    --l4d2: #d64933;
+    --espacio: #4a90e2;
+    --whats: #25d366;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -65,11 +70,16 @@
 
   <header class="top">
     <h1>Proyectos</h1>
-    <p>Software libre hecho por <strong>Kreytos29</strong>: un reproductor de música para Android y Linux, y una herramienta para controlar el celular desde la PC y una mira para juegos en Linux.</p>
+    <p>Software libre hecho por <strong>Kreytos29</strong>, sobre todo para Linux: música, control del celular desde la PC, Android en el escritorio, video con IA, mods de juegos y herramientas del día a día.</p>
     <nav>
       <a class="btn" href="#toastune">Toastune</a>
       <a class="btn" href="#nexohub">NexoHub</a>
       <a class="btn" href="#crosshair">Crosshair</a>
+      <a class="btn" href="#nexoemulator">NexoEmulator</a>
+      <a class="btn" href="#realce">Realce</a>
+      <a class="btn" href="#l4d2">L4D2 Versus Manager</a>
+      <a class="btn" href="#espacio">Espacio</a>
+      <a class="btn" href="#whatslinux">WhatsLinux</a>
       <a class="btn" href="https://github.com/Kreytos29">GitHub</a>
     </nav>
   </header>
@@ -112,7 +122,9 @@
     <ul class="features">
       <li>Detección automática del celular, del USB real y del monitor.</li>
       <li>Perfiles de uso (Competitivo, Streaming, Calidad) y perfiles propios.</li>
-      <li>Mapeo de teclado y mouse a toques, como en los emuladores, con editor visual.</li>
+      <li>Mapeo de teclado y mouse a toques, como en los emuladores, con editor visual. También funciona con Waydroid.</li>
+      <li>Modo DEX: escritorio en el celular con ventanas libres, sin instalar nada.</li>
+      <li>Temas con vista previa (Sakura, Anime, Océano, Neón…).</li>
       <li>Grabación, capturas, conexión por WiFi y verificación de dependencias.</li>
     </ul>
     <figure class="hero">
@@ -144,6 +156,81 @@
     </figure>
     <div class="actions">
       <a class="btn primary" href="https://github.com/Kreytos29/Toast-Crosshair-Linux-">Ver código en GitHub</a>
+    </div>
+  </section>
+
+  <section class="project" id="nexoemulator" style="--accent: var(--emu)">
+    <h2>NexoEmulator</h2>
+    <p class="tag">Experiencia tipo BlueStacks para Linux sobre Waydroid (en desarrollo)</p>
+    <ul class="chips">
+      <li>Kotlin</li><li>Android</li><li>Python</li><li>Waydroid</li><li>Hyprland</li><li>GPL-3</li>
+    </ul>
+    <p class="desc">Juega a juegos de Android en Linux como en un emulador de Windows: launcher propio para Android, ventana integrada con barra lateral y el mapeador de teclado y ratón de NexoHub.</p>
+    <ul class="features">
+      <li>Launcher de Android con biblioteca de juegos.</li>
+      <li>Ventana integrada con barra lateral, al estilo BlueStacks.</li>
+      <li>Mapeo de teclado y ratón con cursor propio y editor de controles acoplado.</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/Kreytos29/NexoEmulator">Ver código en GitHub</a>
+    </div>
+  </section>
+
+  <section class="project" id="realce" style="--accent: var(--realce)">
+    <h2>Realce</h2>
+    <p class="tag">Mejora, reescala e interpola vídeos con IA en Linux (AMD/Vulkan)</p>
+    <ul class="chips">
+      <li>Rust</li><li>ncnn</li><li>Vulkan</li><li>FFmpeg</li><li>RIFE</li><li>MIT</li>
+    </ul>
+    <p class="desc">Una alternativa libre a Topaz Video y Flowframes: motor propio en Rust sobre ncnn y Vulkan, sin pasar imágenes por el disco.</p>
+    <ul class="features">
+      <li>Mejorar con IA (AnimeJaNai, Real-CUGAN, Real-ESRGAN…) con vista previa antes/después.</li>
+      <li>Interpolar fotogramas con RIFE (×2, ×3, ×4) y detección de cortes de escena.</li>
+      <li>Exportar a H.264, H.265 o ProRes, con cola de trabajos y progreso.</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/Kreytos29/Realce">Ver código en GitHub</a>
+    </div>
+  </section>
+
+  <section class="project" id="l4d2" style="--accent: var(--l4d2)">
+    <h2>L4D2 Versus Mod Manager</h2>
+    <p class="tag">Gestor de mods y sprays de Left 4 Dead 2 para Linux</p>
+    <ul class="chips">
+      <li>Python</li><li>Tkinter</li><li>VPK</li><li>VTF</li><li>MIT</li>
+    </ul>
+    <p class="desc">Junta tus addons de la Workshop en un solo paquete para usarlos en Versus y crea sprays desde cualquier imagen o GIF, sin Wine ni webs externas.</p>
+    <ul class="features">
+      <li>Empaqueta los addons marcados en un <code>pak01_dir.vpk</code>.</li>
+      <li>Convierte imágenes y GIF a VTF y deja el spray puesto.</li>
+      <li>Instalador sin sudo y desinstalador que deja el juego de fábrica.</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/Kreytos29/L4D2-Versus-Manager">Ver código en GitHub</a>
+    </div>
+  </section>
+
+  <section class="project" id="espacio" style="--accent: var(--espacio)">
+    <h2>Espacio</h2>
+    <p class="tag">Analizador de disco con papelera</p>
+    <ul class="chips">
+      <li>Python</li><li>GTK4</li><li>libadwaita</li><li>MIT</li>
+    </ul>
+    <p class="desc">Muestra qué ocupa tu disco y deja mandar a la papelera lo que sobra, protegiendo las carpetas del sistema y las tuyas.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/Kreytos29/Espacio">Ver código en GitHub</a>
+    </div>
+  </section>
+
+  <section class="project" id="whatslinux" style="--accent: var(--whats)">
+    <h2>WhatsLinux</h2>
+    <p class="tag">WhatsApp Web en una ventana ligera para Linux</p>
+    <ul class="chips">
+      <li>Rust</li><li>wry</li><li>WebKitGTK</li><li>MIT</li>
+    </ul>
+    <p class="desc">Bandeja con aviso de no leídos, notificaciones nativas y un modo ahorro que deja WhatsApp en ~3&nbsp;% de CPU con la ventana escondida.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/Kreytos29/WhatsLinux">Ver código en GitHub</a>
     </div>
   </section>
 
